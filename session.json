@@ -1,0 +1,31 @@
+{
+ "title": "Weekday email triage for a bakery inbox (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "instructions": "When I paste emails, sort each into one of three piles: Reply needed, Just so you know, Hand to someone else. Give one line per email with the reason, then a 3-line summary at the top. Plain text only."
+  },
+  {
+   "heading": "First briefing"
+  },
+  {
+   "say": "Made-up inbox for Jordan Reyes (ops coordinator at a small bakery chain):\n1. From Dana (owner): \"Need the flour supplier comparison before Friday's call.\"\n2. From Payroll: \"Timesheets for the Elm St store are missing two shifts.\"\n3. From Marco (Elm St manager): \"Walk-in fridge is making a noise again, can someone call the repair guy?\"\n4. Newsletter: \"10 tips for spring menus\"\n5. From Lee (accountant): \"Q2 receipts folder is half empty, please upload by the 20th.\"\n6. From a customer: \"Can I order 40 mini tarts for a wedding on June 8?\""
+  },
+  {
+   "heading": "Making it repeatable"
+  },
+  {
+   "say": "Write my sorting rules as a short checklist I could reuse every morning, including who on my team gets which kind of email (Marco handles store repairs, Lee handles money)."
+  },
+  {
+   "say": "Here are today's new emails: (a) Marco: 'Delivery van has a flat.' (b) Lee: 'Invoice 1182 is overdue by 9 days.' (c) Promo from a packaging company. Sort them with the same rules."
+  },
+  {
+   "heading": "Saving the briefing"
+  },
+  {
+   "say": "Format today's briefing as a page I could save in my notes app, dated Wednesday June 3."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run."
+}
